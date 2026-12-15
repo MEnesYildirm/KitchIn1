@@ -12,18 +12,4 @@
 /captures
 .externalNativeBuild
 .cxx
-
-# Local IDE and generated files
-/.idea/
-/.gradle/
-/.kotlin/
-**/build/
-
-# Local machine settings and secrets
-local.properties
-.env
-.env.*
-!*.env.example
-*.jks
-*.keystore
 local.properties
